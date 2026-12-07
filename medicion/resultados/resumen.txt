@@ -1,0 +1,31 @@
+Archivo: handshakes_20261125T022339Z.csv
+Filas totales: 2520 | con error: 0 | validas sin warm-up: 2400
+
+Normalidad (Shapiro-Wilk): escenarios con p < 0.05 -> 12 de 12
+
+TLS 1.2 vs 1.3 (Mann-Whitney U, Holm):
+  RTT   0 ms | Solo servidor | ahorro mediana    0.12 ms [IC95 0.05; 0.18] | r_rb 0.221 | p_holm 1.32e-04
+  RTT   0 ms | mTLS          | ahorro mediana    0.79 ms [IC95 0.70; 0.89] | r_rb 0.830 | p_holm 1.83e-46
+  RTT  50 ms | Solo servidor | ahorro mediana   50.72 ms [IC95 50.55; 50.88] | r_rb 1.000 | p_holm 2.90e-66
+  RTT  50 ms | mTLS          | ahorro mediana   51.43 ms [IC95 51.25; 51.55] | r_rb 1.000 | p_holm 2.90e-66
+  RTT 100 ms | Solo servidor | ahorro mediana  100.70 ms [IC95 100.59; 100.79] | r_rb 1.000 | p_holm 2.90e-66
+  RTT 100 ms | mTLS          | ahorro mediana  101.63 ms [IC95 101.43; 101.74] | r_rb 1.000 | p_holm 2.90e-66
+
+RTT observado (time_connect de TCP, ms):
+  configurado 0.0 ms | mediana 0.569 | P5 0.444 | P95 0.767 | max 1.100
+  configurado 50.0 ms | mediana 50.826 | P5 50.487 | P95 51.550 | max 53.433
+  configurado 100.0 ms | mediana 100.855 | P5 100.498 | P95 101.649 | max 102.563
+
+Autocorrelacion lag-1 de la latencia (orden de ejecucion): min 0.119, max 0.433
+
+Costo de mTLS (mtls - solo):
+  RTT   0 ms | TLS 1.2 | dif mediana    3.12 ms [IC95 3.04; 3.22] | p_holm 2.90e-66
+  RTT   0 ms | TLS 1.3 | dif mediana    2.45 ms [IC95 2.37; 2.52] | p_holm 2.90e-66
+  RTT  50 ms | TLS 1.2 | dif mediana    3.09 ms [IC95 2.91; 3.25] | p_holm 2.90e-66
+  RTT  50 ms | TLS 1.3 | dif mediana    2.39 ms [IC95 2.25; 2.54] | p_holm 3.23e-66
+  RTT 100 ms | TLS 1.2 | dif mediana    3.27 ms [IC95 3.09; 3.38] | p_holm 2.90e-66
+  RTT 100 ms | TLS 1.3 | dif mediana    2.34 ms [IC95 2.22; 2.47] | p_holm 2.90e-66
+
+Ahorro (mediana 1.2 - 1.3) vs RTT configurado:
+  Solo servidor: pendiente 1.006 vs RTT configurado (ordenada 0.22 ms, R2 1.0000); pendiente 1.003 vs RTT observado
+  mTLS         : pendiente 1.008 vs RTT configurado (ordenada 0.86 ms, R2 1.0000); pendiente 1.006 vs RTT observado

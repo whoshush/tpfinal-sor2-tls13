@@ -1,0 +1,10 @@
+=== RTT 100 ms - inicio 02:23:47 UTC
+rtt min/avg/max/mdev = 100.205/110.731/201.071/30.115 ms
+qdisc netem 8001: root refcnt 2 limit 1000 delay 100ms
+=== RTT 0 ms - inicio 02:29:05 UTC
+rtt min/avg/max/mdev = 0.183/0.226/0.311/0.042 ms
+qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+=== RTT 50 ms - inicio 02:29:28 UTC
+rtt min/avg/max/mdev = 50.467/50.720/51.455/0.299 ms
+qdisc netem 8002: root refcnt 2 limit 1000 delay 50ms
+=== Fin 02:32:17 UTC -> /home/vboxuser/medicion/handshakes_20261125T022339Z.csv
